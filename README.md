@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:4C566A&height=250&section=header&text=Akash%20Kumar&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=ECEFF4" />
   
   <h2>Lead Image Processing Architect & Automation Engineer ⚡</h2>
-  <p><b>Architecting AI-Like Algorithmic Workflows & High-Performance Visual Automations</b></p>
+  <p><b>Architecting AI-Like Algorithmic Workflows, No-Code Builders & Visual Automations</b></p>
   
   <a href="https://www.linkedin.com/in/akash-kumar-1167b262/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:earthlyakash@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -15,37 +15,40 @@
 
 ### 👨‍💻 Executive Summary
 
-I am a highly specialized developer with a deep foundational background in graphic design, now entirely focused on building powerful, logic-driven automation ecosystems. I specialize in pushing the absolute limits of **Python** and **Photoshop Scripting (JSX)** to create algorithms that mimic complex AI behaviors—without relying on traditional, heavy machine learning models. 
+I am a highly specialized developer with a deep foundational background in graphic design, now entirely focused on building powerful, logic-driven automation ecosystems. I specialize in pushing the absolute limits of **Python** and **Photoshop Scripting (JSX)** to create algorithms that mimic complex AI behaviors, as well as architecting **No-Code desktop applications**. 
 
-By combining custom mathematical logic, color space transformations (YCrCb, HSV), and advanced scripting, I build standalone executables and automated pipelines for Windows environments that save thousands of hours in production, e-commerce, and creative workflows.
+By combining custom mathematical logic, visual node architectures, and advanced scripting, I build standalone executables and automated pipelines for Windows environments that save thousands of hours in production, e-commerce, and creative workflows.
 
 ---
 
 ### 🚀 Flagship Architectural Projects
 
-#### 1. Algorithmic E-Commerce Catalog & Compositing Engine
+#### 1. AI-Powered No-Code Windows Software Builder
+* **Core Technology:** Python, Visual Node Architecture, AI Model Integration
+* **Description:** Architected a standalone drag-and-drop desktop application that empowers users to visually construct, design, and compile custom Windows software without writing raw code. 
+  * **Visual UI Development:** Intuitive drag-and-drop workspace for rapid software building.
+  * **AI Integration Pipeline:** Built-in support allowing users to seamlessly embed and deploy pre-trained AI models directly into their generated executables, making AI-driven micro-tools highly accessible.
+
+#### 2. Algorithmic E-Commerce Catalog & Compositing Engine
 * **Core Technology:** Photoshop JSX Scripting, Workflow Automation
 * **Description:** Engineered a fully automated, bulk-processing compositing pipeline designed for large-scale e-commerce datasets. 
   * **Dynamic Compositing:** Takes a single flat-lay clothing input and automatically maps it onto diverse human models across various poses.
-  * **Ghost Mannequin Automation:** Intelligently removes mannequins and reconstructs inner collars/linings.
-  * **Algorithmic Reality:** Handles intelligent background extraction and applies highly realistic color-mapping and environment blending with zero manual intervention.
+  * **Algorithmic Reality:** Handles intelligent background extraction, ghost mannequin reconstruction, and applies highly realistic color-mapping and environment blending with zero manual intervention.
 
-#### 2. Advanced Morphometrics & Multi-Illuminant Color Restoration
-* **Core Technology:** Python, Algorithmic Logic, ActionScript
+#### 3. Advanced Morphometrics & Multi-Illuminant Color Restoration
+* **Core Technology:** Python, Algorithmic Logic
 * **Description:** Developed a suite of smart algorithms that analyze and manipulate human anatomy and lighting based purely on custom mathematical logic:
-  * **Structural Detection:** Algorithms capable of analyzing facial geometry to detect and categorize face types (oval, elongated, wide) for targeted adjustments.
-  * **Multi-Illuminant Skin Restoration:** A proprietary color-correction engine that analyzes faces subjected to complex, multi-colored lighting environments, mathematically isolating and restoring the subject's true, original skin tone.
-  * **Automated Head-Swapping:** Logic-based positioning, skin-tone matching, and blending for seamless human body and face manipulations.
+  * **Structural Detection:** Algorithms capable of analyzing facial geometry to categorize face types for targeted adjustments.
+  * **Multi-Illuminant Skin Restoration:** A proprietary color-correction engine that mathematically isolates and restores true skin tones from complex, multi-colored lighting environments.
+  * **Automated Head-Swapping:** Logic-based positioning, skin-tone matching, and blending for seamless manipulations.
 
-#### 3. The `.akas` Ecosystem: Proprietary Format & Universal Viewer
+#### 4. The `.akas` Ecosystem: Proprietary Format & Universal Viewer
 * **Core Technology:** Python, PyQt, Custom Encoding
-* **Description:** Designed and engineered `.akas`, a next-generation, lightweight image format.
-  * **Format Capabilities:** Optimized for high visual fidelity with a drastically reduced file footprint, supporting both embedded animations and high-quality audio playback.
-  * **Universal Desktop Viewer:** Built a comprehensive standalone viewer application capable of natively rendering `.akas` files, seamlessly supporting industry standards like PSDs, high-res JPGs, and PDFs within a single UI.
+* **Description:** Designed and engineered `.akas`, a next-generation, lightweight image format. Optimized for high visual fidelity with a drastically reduced file footprint, supporting embedded animations and audio. Built a comprehensive standalone desktop viewer capable of natively rendering `.akas`, PSDs, high-res JPGs, and PDFs within a single UI.
 
-#### 4. Visual Drag-and-Drop Scripting Engine for UI Generation
-* **Core Technology:** Python, Desktop App Development
-* **Description:** Architected a standalone visual node-based application that drastically accelerates tool development. It allows developers to automatically generate complex Photoshop Plugin UIs through an intuitive drag-and-drop workspace, entirely eliminating the need to write tedious JSX UI code manually.
+#### 5. Visual Drag-and-Drop Scripting Engine for UI Generation
+* **Core Technology:** Python
+* **Description:** Architected a standalone application that drastically accelerates Photoshop tool development. It allows developers to automatically generate complex Photoshop Plugin UIs through an intuitive drag-and-drop workspace, entirely eliminating the need to write tedious JSX UI code manually.
 
 ---
 
@@ -54,8 +57,7 @@ By combining custom mathematical logic, color space transformations (YCrCb, HSV)
 
 *   **⚡ Bulk Production Suite:** High-speed automation scripts for bulk image renaming, batch format conversion, and automated resizing tailored for massive datasets.
 *   **🎨 Advanced Retouching Algorithms:** Custom tools utilizing alpha masking, red-channel level adjustments, and automated frequency separation for professional skin and hair retouching.
-*   **🛠️ Python-to-EXE Pipelines:** Custom deployment workflows using PyInstaller to package complex image manipulation algorithms and tools into single-click, standalone Windows executables.
-*   **🖼️ UI/UX & Vector Design Assets:** Legacy and active projects featuring responsive HTML/CSS layouts, CSS linear gradient alpha masking, typography, and corporate identity graphics.
+*   **🛠️ Python-to-EXE Pipelines:** Custom deployment workflows using PyInstaller to package complex logic and ONNX scripts into single-click, standalone Windows executables.
 
 ---
 
