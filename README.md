@@ -1,93 +1,84 @@
-<div align="center">
-  <h1>Akash Kumar</h1>
-  <h3>Lead Image Processing Architect & Automation Engineer ⚡</h3>
-  <p><b>Architecting AI-Like Algorithmic Workflows, No-Code Builders & Visual Automations</b></p>
-  
-  <p>
-    <a href="https://www.linkedin.com/in/akash-kumar-1167b262/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:earthlyakash@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://github.com/earthlyakash"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
-</div>
+# 👋 Welcome to Akash's Workspace
+
+> **Lead Image Processing Architect & Automation Engineer**  
+> *Architecting AI-like algorithmic workflows, No-Code builders, and high-performance visual automations.*
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/akash-kumar-1167b262/)
+[![Email](https://img.shields.io/badge/Email_Me-earthlyakash@gmail.com-D14836?style=flat-square&logo=gmail)](mailto:earthlyakash@gmail.com)
 
 ---
 
-### 👨‍💻 Executive Overview
-I am a specialized developer bridging the gap between graphic design and advanced software engineering. I push the limits of **Python** and **Photoshop Scripting (JSX)** to create algorithms that mimic complex AI behaviors, alongside architecting standalone **No-Code desktop applications**. By combining custom mathematical logic, visual node architectures, and advanced scripting, I build pipelines for Windows environments that save thousands of hours in production, e-commerce, and creative workflows.
+## 🚀 Executive Overview
+
+I am a specialized developer bridging the gap between graphic design and advanced software engineering. My core expertise lies in pushing the limits of **Python** and **Photoshop Scripting (JSX)** to create complex logic that mimics AI behaviors, entirely without heavy machine learning models.
+
+- 🔭 **Focus:** Building standalone No-Code desktop applications and automated pipelines for Windows.
+- 💡 **Philosophy:** If it requires repetitive clicks, it should be automated through custom mathematical logic and visual node architectures.
+- ⚡ **Impact:** Saving thousands of hours in production, e-commerce, and creative workflows.
 
 ---
 
-### 🚀 Flagship Architectural Projects
+## 💻 Flagship Architecture & Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💻 AI-Powered Windows Software Generator</h3>
-      <p>A standalone "master" desktop application functioning as a <b>No-Code software builder</b>. Users can visually construct, design, and compile their own custom Windows automation tools (generating new <code>.exe</code> files) via a drag-and-drop interface.</p>
-      <p><i>Features built-in AI model support to seamlessly embed smart capabilities directly into the generated micro-software.</i></p>
-      <code>Python</code> <code>Node Architecture</code> <code>AI Integration</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎨 Visual Drag-and-Drop PS UI Builder</h3>
-      <p>A dedicated desktop application that accelerates Adobe Photoshop tool development. Allows developers to visually design plugin interfaces using a intuitive drag-and-drop workspace.</p>
-      <p><i>Relies purely on custom logic to automatically generate the complex underlying JSX UI code, entirely eliminating manual scripting.</i></p>
-      <code>Python</code> <code>UI Automation</code> <code>JSX Scripting</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛍️ Algorithmic Catalog & Compositing Engine</h3>
-      <p>A fully automated, bulk-processing compositing pipeline for large-scale e-commerce datasets. Automatically maps a single flat-lay clothing input onto diverse human models across various poses.</p>
-      <p><i>Intelligently handles background extraction, ghost mannequin reconstruction, and applies realistic color-mapping.</i></p>
-      <code>Photoshop JSX</code> <code>Automation</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧬 Morphometrics & Color Restoration</h3>
-      <p>Smart algorithms that analyze and manipulate human anatomy and lighting based on custom mathematical logic. Categorizes face types for targeted visual adjustments.</p>
-      <p><i>Mathematically isolates and restores true skin tones from complex, multi-colored lighting environments.</i></p>
-      <code>Python</code> <code>Algorithmic Logic</code> <code>Computer Vision</code>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>📦 The <code>.akas</code> Ecosystem: Proprietary Format & Universal Viewer</h3>
-      <p>Designed a next-generation, lightweight image format optimized for high visual fidelity, supporting embedded animations and audio. Built a companion standalone desktop viewer capable of natively rendering <code>.akas</code>, PSDs, high-res JPGs, and PDFs within a single ecosystem.</p>
-      <code>Python</code> <code>PyQt</code> <code>Custom Encoding</code>
-    </td>
-  </tr>
-</table>
+### 🏗️ 1. AI-Powered Windows Software Generator (EXE to EXE)
+A standalone "master" desktop application functioning as a **No-Code software builder**.
+- **The Concept:** Empowers users to visually construct, design, and compile custom Windows automation tools (generating new `.exe` files) via an intuitive drag-and-drop interface.
+- **Key Feature:** Features built-in AI model support to seamlessly embed smart capabilities directly into the generated micro-software.
+- **Tech Stack:** `Python` • `Visual Node Architecture` • `AI Integration`
+
+### 🎨 2. Visual Drag-and-Drop Photoshop UI Builder
+A dedicated desktop application designed to accelerate Adobe Photoshop tool development.
+- **The Concept:** Allows developers to visually design plugin interfaces using a drag-and-drop workspace.
+- **The Logic:** Relies purely on custom algorithms to automatically generate the complex underlying JSX UI code, entirely eliminating manual scripting.
+- **Tech Stack:** `Python` • `UI Automation` • `JSX Scripting`
+
+### 🛍️ 3. Algorithmic Catalog & Compositing Engine
+A fully automated, bulk-processing compositing pipeline engineered for large-scale e-commerce datasets.
+- **The Concept:** Takes a single flat-lay clothing input and automatically maps it onto diverse human models across various poses.
+- **The Logic:** Intelligently handles background extraction, ghost mannequin reconstruction, and applies highly realistic color-mapping with zero manual intervention.
+- **Tech Stack:** `Photoshop JSX` • `Workflow Automation`
+
+### 🧬 4. Advanced Morphometrics & Color Restoration
+Smart algorithms that analyze and manipulate human anatomy and lighting based on custom mathematical logic.
+- **Structural Detection:** Categorizes face types (oval, elongated, wide) for targeted visual adjustments and automated head-swapping.
+- **Color Restoration:** Mathematically isolates and restores true skin tones from complex, multi-colored lighting environments.
+- **Tech Stack:** `Python` • `Algorithmic Logic` • `ActionScript`
+
+### 📦 5. The `.akas` Ecosystem
+A next-generation, lightweight proprietary image format and companion viewer.
+- **The Concept:** Optimized for high visual fidelity with a drastically reduced file footprint, supporting embedded animations and audio.
+- **Universal Viewer:** A standalone desktop application capable of natively rendering `.akas`, PSDs, high-res JPGs, and PDFs within a single ecosystem.
+- **Tech Stack:** `Python` • `PyQt` • `Custom Encoding`
 
 ---
 
-### 🛠️ Utility Scripts & Workflow Accelerators
+## 🛠️ Utility Scripts & Accelerators
+*A collection of powerful efficiency plugins available across my repositories:*
 
-- **⚡ Bulk Production Suite:** High-speed automation scripts for bulk image renaming, batch format conversion, and automated dataset resizing.
-- **🎨 Advanced Retouching Algorithms:** Logic-based tools utilizing alpha masking, red-channel level adjustments, and automated frequency separation for skin/hair retouching.
-- **⚙️ Python-to-EXE Pipelines:** Custom deployment workflows using PyInstaller to package complex logic and algorithms into single-click Windows executables.
+* **⚡ Bulk Production Suite:** High-speed automation scripts for bulk image renaming, batch format conversion, and automated resizing.
+* **✨ Advanced Retouching Algorithms:** Logic-based tools utilizing alpha masking, red-channel level adjustments, and automated frequency separation.
+* **⚙️ Python-to-EXE Pipelines:** Custom deployment workflows using PyInstaller to package complex algorithms into single-click Windows executables.
 
 ---
 
-### 💻 Technical Arsenal
+## ⚙️ Technical Arsenal
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Photoshop_JSX-31A8FF?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
-  <img src="https://img.shields.io/badge/ActionScript-D92121?style=for-the-badge&logo=adobe&logoColor=white" />
-  <img src="https://img.shields.io/badge/Algorithm_Design-000000?style=for-the-badge" />
-</div>
+| Core Scripting & Logic | Desktop Architecture | Design Foundation |
+| :--- | :--- | :--- |
+| `Python` | `PyQt5` | `Adobe Photoshop` |
+| `Photoshop JSX` | `Windows Executables` | `Adobe Illustrator` |
+| `ActionScript 2.0 / 3.0` | `Visual Node Systems`| `CorelDraw` |
+| `Algorithmic Design` | `Automation Pipelines` | `Graphic Workflows` |
+
+---
+
+## 📊 Analytics
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobe%20illustrator&logoColor=white" />
-  <img src="https://img.shields.io/badge/CorelDraw-1C1C1B?style=for-the-badge" />
-</div>
-
----
-
-### 📊 Development Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=earthlyakash&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=earthlyakash&theme=radical&hide_border=true" width="48%" />
+  <a href="https://github.com/earthlyakash">
+    <img src="https://github-readme-stats.vercel.app/api?username=earthlyakash&show_icons=true&theme=transparent&hide_border=true&title_color=31A8FF&text_color=8b949e" width="45%" />
+  </a>
+  <a href="https://github.com/earthlyakash">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=earthlyakash&theme=transparent&hide_border=true&title_color=31A8FF&text_color=8b949e" width="45%" />
+  </a>
 </div>
