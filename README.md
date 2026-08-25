@@ -1,48 +1,61 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=250&section=header&text=Hi,%20I'm%20Akash&fontSize=70&fontAlignY=35&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:4C566A&height=250&section=header&text=Akash%20Kumar&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=ECEFF4" />
   
-  <h2>Creative Technologist & Image Processing Architect 🚀</h2>
-  <p><b>Bridging the gap between Advanced AI, Automation, and Visual Design</b></p>
+  <h2>Lead Image Processing Architect & Automation Engineer ⚡</h2>
+  <p><b>Architecting AI-Like Algorithmic Workflows & High-Performance Visual Automations</b></p>
   
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/akash-kumar-1167b262/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:earthlyakash@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/earthlyakash"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   
   <br><br>
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 Executive Summary
 
-I am a highly specialized developer with a strong background in graphic design who transitioned into building powerful automated pipelines and AI-driven image processing tools. My expertise lies in automating complex, time-consuming creative workflows using algorithmic logic, Python, and advanced scripting. 
+I am a highly specialized developer with a deep foundational background in graphic design, now entirely focused on building powerful, logic-driven automation ecosystems. I specialize in pushing the absolute limits of **Python** and **Photoshop Scripting (JSX)** to create algorithms that mimic complex AI behaviors—without relying on traditional, heavy machine learning models. 
 
-From engineering custom standalone UI tools to designing deep learning models for facial morphometrics and color restoration, I focus on maximizing efficiency and creating pixel-perfect reality through automation.
-
-- 🔬 **Current Focus:** Developing standalone executable image manipulation tools, neural colorization, and real-time computer vision applications.
-- 💡 **Philosophy:** If it requires repetitive clicks, it should be automated.
-- 🔭 **Interests:** Digital Image Processing, Full-Stack Architecture, Alpha Masking Algorithms, and Visual Scripting Engines.
+By combining custom mathematical logic, color space transformations (YCrCb, HSV), and advanced scripting, I build standalone executables and automated pipelines for Windows environments that save thousands of hours in production, e-commerce, and creative workflows.
 
 ---
 
-### 🚀 Highlighted Engineering & AI Projects
+### 🚀 Flagship Architectural Projects
 
-#### 1. `.akas` - Next-Gen Custom Image Format & Universal Viewer
-*Engineered a proprietary, lightweight image extension (`.akas`) that supports high-quality visualization, embedded animation, and audio playback. Developed a companion Python/PyQt-based universal viewer capable of natively reading `.akas`, PSDs, PDFs, JPGs, and other complex formats within a single ecosystem.*
+#### 1. Algorithmic E-Commerce Catalog & Compositing Engine
+* **Core Technology:** Photoshop JSX Scripting, Workflow Automation
+* **Description:** Engineered a fully automated, bulk-processing compositing pipeline designed for large-scale e-commerce datasets. 
+  * **Dynamic Compositing:** Takes a single flat-lay clothing input and automatically maps it onto diverse human models across various poses.
+  * **Ghost Mannequin Automation:** Intelligently removes mannequins and reconstructs inner collars/linings.
+  * **Algorithmic Reality:** Handles intelligent background extraction and applies highly realistic color-mapping and environment blending with zero manual intervention.
 
-#### 2. Intelligent E-Commerce Catalog Engine
-*Built an automated ghost-mannequin and cataloging algorithm that takes a single flat-clothing input and dynamically maps it onto multiple human models in various poses. The algorithm handles background extraction, realistic color mapping, and environment blending without manual intervention.*
+#### 2. Advanced Morphometrics & Multi-Illuminant Color Restoration
+* **Core Technology:** Python, Algorithmic Logic, ActionScript
+* **Description:** Developed a suite of smart algorithms that analyze and manipulate human anatomy and lighting based purely on custom mathematical logic:
+  * **Structural Detection:** Algorithms capable of analyzing facial geometry to detect and categorize face types (oval, elongated, wide) for targeted adjustments.
+  * **Multi-Illuminant Skin Restoration:** A proprietary color-correction engine that analyzes faces subjected to complex, multi-colored lighting environments, mathematically isolating and restoring the subject's true, original skin tone.
+  * **Automated Head-Swapping:** Logic-based positioning, skin-tone matching, and blending for seamless human body and face manipulations.
 
-#### 3. AI-Driven Morphometrics & Retouching Suite
-*Developed custom computer vision algorithms integrating OpenCV and MediaPipe for advanced anatomical analysis:*
-*   **Facial Geometry Detection:** Identifies face structures (oval, long, wide) for targeted processing.
-*   **Multi-Illuminant Color Correction:** Analyzes complex, multi-colored lighting on faces and uses algorithmic restoration to extract and balance the original, true skin tone.
-*   **Skin Tone & Feature Detection:** Automated landmark-based mapping and head-swapping capabilities utilizing Thin Plate Spline deformations.
+#### 3. The `.akas` Ecosystem: Proprietary Format & Universal Viewer
+* **Core Technology:** Python, PyQt, Custom Encoding
+* **Description:** Designed and engineered `.akas`, a next-generation, lightweight image format.
+  * **Format Capabilities:** Optimized for high visual fidelity with a drastically reduced file footprint, supporting both embedded animations and high-quality audio playback.
+  * **Universal Desktop Viewer:** Built a comprehensive standalone viewer application capable of natively rendering `.akas` files, seamlessly supporting industry standards like PSDs, high-res JPGs, and PDFs within a single UI.
 
-#### 4. Drag-and-Drop Visual Scripting Engine for Photoshop
-*Created a Python-based visual UI development tool that generates automated Photoshop workflows. It allows users to build complex Photoshop extensions using an intuitive drag-and-drop interface, drastically reducing the time required to build custom plugins.*
+#### 4. Visual Drag-and-Drop Scripting Engine for UI Generation
+* **Core Technology:** Python, Desktop App Development
+* **Description:** Architected a standalone visual node-based application that drastically accelerates tool development. It allows developers to automatically generate complex Photoshop Plugin UIs through an intuitive drag-and-drop workspace, entirely eliminating the need to write tedious JSX UI code manually.
 
-#### 5. Neural Image Processing & Full-Stack Apps
-*Integrated ONNX models (like LaMa for inpainting and DDColor for neural colorization) into scalable applications. Also architected real-time full-stack systems using Node.js, Express, MongoDB, and Flutter for cross-platform utility.*
+---
+
+### 📦 Micro-Tools & Utility Scripts (Repository Highlights)
+*A collection of powerful efficiency scripts, plugins, and workflow accelerators available across my repositories.*
+
+*   **⚡ Bulk Production Suite:** High-speed automation scripts for bulk image renaming, batch format conversion, and automated resizing tailored for massive datasets.
+*   **🎨 Advanced Retouching Algorithms:** Custom tools utilizing alpha masking, red-channel level adjustments, and automated frequency separation for professional skin and hair retouching.
+*   **🛠️ Python-to-EXE Pipelines:** Custom deployment workflows using PyInstaller to package complex image manipulation algorithms and tools into single-click, standalone Windows executables.
+*   **🖼️ UI/UX & Vector Design Assets:** Legacy and active projects featuring responsive HTML/CSS layouts, CSS linear gradient alpha masking, typography, and corporate identity graphics.
 
 ---
 
@@ -50,59 +63,36 @@ From engineering custom standalone UI tools to designing deep learning models fo
 
 <table align="center">
   <tr>
-    <td align="center" width="25%">
-      <b>🧠 Computer Vision & AI</b><br><br>
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/MediaPipe-00B4A9?style=flat-square" />
-    </td>
-    <td align="center" width="25%">
-      <b>💻 Languages & Core</b><br><br>
+    <td align="center" width="33%">
+      <b>💻 Core Scripting & Logic</b><br><br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/ActionScript-D92121?style=flat-square&logo=adobe&logoColor=white" />
-    </td>
-    <td align="center" width="25%">
-      <b>📱 Web & App Dev</b><br><br>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
-    </td>
-    <td align="center" width="25%">
-      <b>🎨 Design & Automation</b><br><br>
       <img src="https://img.shields.io/badge/Photoshop_JSX-31A8FF?style=flat-square&logo=adobe%20photoshop&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobe%20illustrator&logoColor=white" /><br>
-      <img src="https://img.shields.io/badge/CorelDraw-1C1C1B?style=flat-square" /><br>
-      <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white" />
+      <img src="https://img.shields.io/badge/ActionScript_2.0_|_3.0-D92121?style=flat-square&logo=adobe&logoColor=white" />
+    </td>
+    <td align="center" width="33%">
+      <b>⚙️ Desktop & Architecture</b><br><br>
+      <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white" /><br>
+      <img src="https://img.shields.io/badge/Windows_Executable-0078D6?style=flat-square&logo=windows&logoColor=white" /><br>
+      <img src="https://img.shields.io/badge/Algorithm_Design-000000?style=flat-square&logo=codewars&logoColor=white" />
+    </td>
+    <td align="center" width="33%">
+      <b>🎨 Design & Graphics Foundation</b><br><br>
+      <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobe%20photoshop&logoColor=white" /><br>
+      <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=flat-square&logo=adobe%20illustrator&logoColor=white" /><br>
+      <img src="https://img.shields.io/badge/CorelDraw-1C1C1B?style=flat-square" />
     </td>
   </tr>
 </table>
 
 ---
 
-### 📦 Mini-Tools & Workflow Accelerators
-*A collection of utility scripts and automation plugins residing in my repositories to eliminate redundancy:*
-
-*   **⚡ Bulk Processing Utilities:** High-speed algorithms for bulk image renaming, resizing, format conversion, and automated background extraction for E-commerce datasets.
-*   **🎨 Advanced Retouching Scripts:** Automated tools utilizing YCrCb/HSV color space transformations, alpha masking, and frequency separation.
-*   **🛠️ Python-to-EXE Pipelines:** Custom PyInstaller workflows for packaging complex OpenCV and ONNX scripts into single-click executable software for Windows environments.
-
----
-
-### 📊 GitHub Activity & Analytics
+### 📊 Development Analytics
 
 <div align="center">
-  <a href="https://github.com/earthlyakash">
-    <img src="https://github-readme-stats.vercel.app/api?username=earthlyakash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
-  </a>
-  <a href="https://github.com/earthlyakash">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=earthlyakash&theme=tokyonight&hide_border=true&background=0D1117" width="48%" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=earthlyakash&show_icons=true&theme=nord&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=earthlyakash&theme=nord&hide_border=true" width="48%" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C566A,100:2E3440&height=100&section=footer" />
 </div>
